@@ -1069,8 +1069,9 @@
       .hero-meta,
       .standard-dishes-grid,
       .buffet-photo-strip,
-      .gallery-grid {
-        grid-template-columns: 1fr;
+      .gallery-grid,
+      .promo-grid {
+        grid-template-columns: 1fr !important;
       }
       .alacarte-card {
         grid-template-columns: 1fr;
@@ -1164,10 +1165,10 @@
           </div>
           <div class="hero-photo-stack">
             <div class="hero-photo-sub">
-              <img src="images/mockup-crispy-hoppers.jpg" alt="Krispiga srilankesiska hoppers" />
+              <img src="images/hopper-pan.jpg" alt="Krispig srilankesisk ägghopper i panna över öppen låga" />
             </div>
             <div class="hero-photo-sub">
-              <img src="images/fb-glazed-beef.jpg" alt="Kryddig glaserad biff med salladslök" />
+              <img src="images/hopper-thali.jpg" alt="Srilankesisk ägghopper med curries och sambol" />
             </div>
           </div>
         </div>
@@ -1237,10 +1238,9 @@
               </div>
 
               <!-- Crispy Hoppers Add-On -->
-              <div class="hoppers-addon" id="hoppers-card" onclick="openLightbox('images/mockup-crispy-hoppers.jpg', null, getHoppersCaption())">
+              <div class="hoppers-addon" id="hoppers-card" onclick="openLightbox(currentHopperImg, null, getHoppersCaption())">
                 <div class="hoppers-img-wrap">
-                  <img src="images/mockup-crispy-hoppers.jpg" alt="Krispiga Hoppers – tillval till Premium-buffén" loading="lazy" />
-                  <span class="mockup-badge" data-i18n="mockup_label">Mockup-bild</span>
+                  <img id="hoppers-img" src="images/hopper-thali.jpg" alt="Krispiga Hoppers – tillval till Premium-buffén" loading="lazy" />
                 </div>
                 <div class="hoppers-body">
                   <strong id="hoppers-title">Krispiga Hoppers (Tillval)</strong>
@@ -1260,22 +1260,14 @@
                   <span class="day-theme-pill" id="standard-day-theme">Forntida jackfruit &amp; kryddstarka klassiker</span>
                 </div>
 
-                <div class="buffet-photo-strip" style="margin-top: 18px;">
-                  <div class="buffet-photo-card" onclick="openLightbox('images/mockup-premium-buffet.jpg', null, getBuffetImgCaption(1))">
-                    <img src="images/mockup-premium-buffet.jpg" alt="Srilankesisk ris &amp; curry buffé" loading="lazy" />
-                    <span class="mockup-badge" data-i18n="mockup_label">Mockup-bild</span>
-                  </div>
-                  <div class="buffet-photo-card" onclick="openLightbox('images/fb-catering-spread.jpg', null, getBuffetImgCaption(2))">
-                    <img src="images/fb-catering-spread.jpg" alt="Fräscha sallader och hemlagade röror" loading="lazy" />
-                  </div>
-                </div>
+                <div class="buffet-photo-strip" id="buffet-photo-strip" style="margin-top: 18px;"></div>
 
                 <div class="standard-dishes-grid" id="standard-dishes" style="margin-top: 18px;"></div>
               </div>
 
               <div class="table-footnote">
                 <span data-i18n="table_note_left">Serveras måndag – fredag kl. 10.00 – 18.00 · Vegetariska &amp; veganska alternativ varje dag.</span>
-                <span data-i18n="table_note_right">Mockup-bilder visas inför nyöppningen.</span>
+                <span data-i18n="table_note_right">Färska rätter lagade från grunden varje dag.</span>
               </div>
             </div>
           </div>
@@ -1311,6 +1303,34 @@
         </p>
 
         <div class="gallery-grid">
+          <article class="gallery-card" onclick="openLightbox('images/hopper-pan.jpg', 'cap_9')">
+            <div class="gallery-thumb">
+              <img src="images/hopper-pan.jpg" alt="Krispig srilankesisk ägghopper i panna" loading="lazy" />
+            </div>
+            <div class="gallery-caption" data-i18n="cap_9">Krispiga hoppers direkt från pannan</div>
+          </article>
+
+          <article class="gallery-card" onclick="openLightbox('images/hopper-platter.jpg', 'cap_10')">
+            <div class="gallery-thumb">
+              <img src="images/hopper-platter.jpg" alt="Fat med sex krispiga ägghoppers och curry" loading="lazy" />
+            </div>
+            <div class="gallery-caption" data-i18n="cap_10">Ägghoppers-fat med kryddig curry</div>
+          </article>
+
+          <article class="gallery-card" onclick="openLightbox('images/pol-roti.jpg', 'cap_11')">
+            <div class="gallery-thumb">
+              <img src="images/pol-roti.jpg" alt="Gyllene srilankesiskt Pol Roti" loading="lazy" />
+            </div>
+            <div class="gallery-caption" data-i18n="cap_11">Gyllene nystekt Pol Roti</div>
+          </article>
+
+          <article class="gallery-card" onclick="openLightbox('images/premium-ghee-rice.jpg', 'cap_12')">
+            <div class="gallery-thumb">
+              <img src="images/premium-ghee-rice.jpg" alt="Kryddat ghee-ris med rostad lök och cashewnötter" loading="lazy" />
+            </div>
+            <div class="gallery-caption" data-i18n="cap_12">Kungligt ghee-ris med cashewnötter &amp; curryblad</div>
+          </article>
+
           <article class="gallery-card" onclick="openLightbox('images/fb-vada-fritters.jpg', 'cap_1')">
             <div class="gallery-thumb">
               <img src="images/fb-vada-fritters.jpg" alt="Krispiga srilankesiska vade med dipp och rödbetshummus" loading="lazy" />
@@ -1332,40 +1352,29 @@
             <div class="gallery-caption" data-i18n="cap_3">Aubergineröra med granatäpple &amp; örter</div>
           </article>
 
-          <article class="gallery-card" onclick="openLightbox('images/fb-catering-spread.jpg', 'cap_4')">
-            <div class="gallery-thumb">
-              <img src="images/fb-catering-spread.jpg" alt="Buffé med fräscha sallader och hemlagade röror" loading="lazy" />
-            </div>
-            <div class="gallery-caption" data-i18n="cap_4">Fräscha sallader &amp; hemlagade röror</div>
-          </article>
-
-          <article class="gallery-card" onclick="openLightbox('images/ig-green-beans.jpg', 'cap_5')">
-            <div class="gallery-thumb">
-              <img src="images/ig-green-beans.jpg" alt="Srilankesiska kryddade haricots verts med rödlök" loading="lazy" />
-            </div>
-            <div class="gallery-caption" data-i18n="cap_5">Kryddade gröna bönor med rödlök</div>
-          </article>
-
-          <article class="gallery-card" onclick="openLightbox('images/fb-beetroot-hummus.jpg', 'cap_6')">
-            <div class="gallery-thumb">
-              <img src="images/fb-beetroot-hummus.jpg" alt="Rödbetshummus toppad med rostade betor och färska skott" loading="lazy" />
-            </div>
-            <div class="gallery-caption" data-i18n="cap_6">Rödbetshummus med rostade betor</div>
-          </article>
-
           <article class="gallery-card" onclick="openLightbox('images/ig-pomegranate-dessert.jpg', 'cap_7')">
             <div class="gallery-thumb">
               <img src="images/ig-pomegranate-dessert.jpg" alt="Krämiga efterrätter i glas med färskt granatäpple" loading="lazy" />
             </div>
             <div class="gallery-caption" data-i18n="cap_7">Krämiga efterrätter med granatäpple</div>
           </article>
+        </div>
 
-          <article class="gallery-card" onclick="openLightbox('images/fb-canape-platter.jpg', 'cap_8')">
-            <div class="gallery-thumb">
-              <img src="images/fb-canape-platter.jpg" alt="Färska snittar med avokado, tomat och basilika" loading="lazy" />
+        <!-- Dwell Café Branded Highlights (Buffet, Lunch & Catering) -->
+        <div style="margin-top: 48px;">
+          <div class="section-eyebrow" data-i18n="promo_eyebrow">Buffé · Lunch · Catering</div>
+          <h3 class="serif" style="font-size: 1.95rem; color: var(--emerald); margin-bottom: 18px;" data-i18n="promo_title">Dine-in &amp; Catering i Uppsala</h3>
+          <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px;" class="promo-grid">
+            <div class="gallery-card" onclick="openLightbox('images/promo-buffet.jpg', 'promo_1')">
+              <img src="images/promo-buffet.jpg" alt="Dwell Café buffé för köttälskare och vegetarianer" loading="lazy" style="width:100%; aspect-ratio: 9 / 14; object-fit: cover;" />
             </div>
-            <div class="gallery-caption" data-i18n="cap_8">Färska smaker med avokado, tomat &amp; basilika</div>
-          </article>
+            <div class="gallery-card" onclick="openLightbox('images/promo-lunch.jpg', 'promo_2')">
+              <img src="images/promo-lunch.jpg" alt="Dwell Café lunch på Fyrislundsgatan 19" loading="lazy" style="width:100%; aspect-ratio: 9 / 14; object-fit: cover;" />
+            </div>
+            <div class="gallery-card" onclick="openLightbox('images/promo-catering.jpg', 'promo_3')">
+              <img src="images/promo-catering.jpg" alt="Catering by Dwell Café Uppsala" loading="lazy" style="width:100%; aspect-ratio: 9 / 14; object-fit: cover;" />
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -1515,14 +1524,14 @@
         premium_sub: "Vår exklusiva hörna inspirerad av forntida srilankesiska recept, lergrytor och handrostade kryddor.",
         standard_kicker: "Ordinarie Srilankesisk Buffé",
         table_note_left: "Serveras måndag – fredag kl. 10.00 – 18.00 · Vegetariska & veganska alternativ varje dag.",
-        table_note_right: "Mockup-bilder visas inför nyöppningen.",
+        table_note_right: "Färska rätter lagade från grunden varje dag.",
         mockup_label: "Mockup-bild",
         today_label: "Idag",
         day_buffet_suffix: "ens buffé",
         alacarte_eyebrow: "Helgens höjdpunkt",
         alacarte_title: "Lördagens À la carte-meny",
         alacarte_desc: "Varje lördag bjuder vi på vår fullständiga À la carte-meny hela dagen från förmiddag till sen kväll – nygjorda srilankesiska signaturrätter, krispiga hoppers, lamprais och nybryggt Ceylon-te.",
-        alacarte_badge_suffix: "Förhandsvisning med mockup-bilder",
+        alacarte_badge_suffix: "Srilankesiska signaturrätter hela lördagen",
         gallery_eyebrow: "Smakprov från köket",
         gallery_title: "Från vårt srilankesiska kök & café",
         gallery_desc: "En glimt av färgerna, kryddorna och kärleken som ligger bakom maten på Dwell Café. Klicka på en bild för att se den större.",
@@ -1534,6 +1543,15 @@
         cap_6: "Rödbetshummus med rostade betor",
         cap_7: "Krämiga efterrätter med granatäpple",
         cap_8: "Färska smaker med avokado, tomat & basilika",
+        cap_9: "Krispiga hoppers direkt från pannan",
+        cap_10: "Ägghoppers-fat med kryddig curry",
+        cap_11: "Gyllene nystekt Pol Roti",
+        cap_12: "Kungligt ghee-ris med cashewnötter & curryblad",
+        promo_eyebrow: "Buffé · Lunch · Catering",
+        promo_title: "Dine-in & Catering i Uppsala",
+        promo_1: "Dwell Café – Buffé för både köttälskare och vegetarianer",
+        promo_2: "Lunch, middag, fika & catering på Fyrislundsgatan 19",
+        promo_3: "Catering by Dwell Café – autentiska srilankesiska bufféer",
         visit_eyebrow: "Välkommen tillbaka",
         visit_title: "Öppettider & kontakt",
         visit_desc: "Har du frågor om nyöppningen, våra bufféer, lördagens À la carte eller catering? Hör gärna av dig till oss.",
@@ -1584,14 +1602,14 @@
         premium_sub: "Our exclusive corner inspired by ancient Sri Lankan recipes, clay-pot cooking, and hand-roasted spices.",
         standard_kicker: "Standard Sri Lankan Buffet",
         table_note_left: "Served Monday – Friday 10:00 – 18:00 · Vegetarian & vegan options every day.",
-        table_note_right: "Mockup food photos shown ahead of our opening.",
+        table_note_right: "Fresh dishes cooked from scratch every day.",
         mockup_label: "Mockup photo",
         today_label: "Today",
         day_buffet_suffix: "'s Buffet",
         alacarte_eyebrow: "Weekend Highlight",
         alacarte_title: "Saturday À La Carte Menu",
         alacarte_desc: "Every Saturday we serve our full À la carte menu all day from 10:00 to 22:00 – freshly prepared Sri Lankan signature dishes, crispy hoppers, banana-leaf lamprais, and freshly brewed Ceylon tea.",
-        alacarte_badge_suffix: "Preview with mockup photos",
+        alacarte_badge_suffix: "Sri Lankan signature dishes all day Saturday",
         gallery_eyebrow: "A Taste From the Kitchen",
         gallery_title: "From Our Sri Lankan Kitchen & Café",
         gallery_desc: "A glimpse of the colours, spices, and care behind the food at Dwell Café. Click any photo to view it larger.",
@@ -1603,6 +1621,15 @@
         cap_6: "Beetroot hummus with roasted beets",
         cap_7: "Creamy glass desserts with pomegranate",
         cap_8: "Fresh plates with avocado, tomato & basil",
+        cap_9: "Crispy hoppers fresh off the pan",
+        cap_10: "Egg hoppers sharing platter with spiced curry",
+        cap_11: "Golden freshly griddled Pol Roti",
+        cap_12: "Royal ghee rice with cashews & curry leaves",
+        promo_eyebrow: "Buffet · Lunch · Catering",
+        promo_title: "Dine-in & Catering in Uppsala",
+        promo_1: "Dwell Café – A buffet for meat lovers & veggie friends alike",
+        promo_2: "Lunch, dinner, fika & catering at Fyrislundsgatan 19",
+        promo_3: "Catering by Dwell Café – authentic Sri Lankan buffets",
         visit_eyebrow: "Welcome Back",
         visit_title: "Opening Hours & Contact",
         visit_desc: "Questions about our opening, weekday buffets, Saturday À la carte, or catering? We'd love to hear from you.",
@@ -1630,6 +1657,7 @@
     let todayWeekdayKey = null;
     let currentLightboxKey = null;
     let currentLightboxCustomText = null;
+    let currentHopperImg = "images/hopper-thali.jpg";
 
     function getStockholmWeekdayKey() {
       try {
@@ -1730,6 +1758,9 @@
 
       document.getElementById("hoppers-title").textContent = dayObj.premiumCorner.addon.name[currentLang];
       document.getElementById("hoppers-desc").textContent = dayObj.premiumCorner.addon.desc[currentLang];
+      currentHopperImg = dayObj.premiumCorner.addon.image || "images/hopper-thali.jpg";
+      const hImg = document.getElementById("hoppers-img");
+      if (hImg) hImg.src = currentHopperImg;
 
       // Right Side: Standard Weekday Buffet
       const dayLabel = dayObj.label[currentLang];
@@ -1737,6 +1768,21 @@
         ? `${dayLabel}ens buffé`
         : `${dayLabel}'s Buffet`;
       document.getElementById("standard-day-theme").textContent = dayObj.theme[currentLang];
+
+      const photoStrip = document.getElementById("buffet-photo-strip");
+      const imgs = dayObj.standardBuffet.images || [
+        { src: "images/buffet-rolls.jpg", caption: { sv: "Srilankesisk buffé", en: "Sri Lankan buffet" } },
+        { src: "images/buffet-trays.jpg", caption: { sv: "Dagens varma bufférätter", en: "Today's hot buffet trays" } }
+      ];
+      photoStrip.innerHTML = imgs.map(imgObj => {
+        const cap = (imgObj.caption && imgObj.caption[currentLang]) || "";
+        const safeCap = cap.replace(/'/g, "\\'");
+        return `
+          <div class="buffet-photo-card" onclick="openLightbox('${imgObj.src}', null, '${safeCap}')">
+            <img src="${imgObj.src}" alt="${cap}" loading="lazy" />
+          </div>
+        `;
+      }).join("");
 
       const stdContainer = document.getElementById("standard-dishes");
       stdContainer.innerHTML = dayObj.standardBuffet.dishes.map(d => `
@@ -1782,8 +1828,8 @@
 
     function getHoppersCaption() {
       return currentLang === "sv"
-        ? "Krispiga Hoppers – tillval till vår exklusiva Premium-buffé (mockup-bild)"
-        : "Crispy Hoppers – add-on to our exclusive Premium buffet (mockup photo)";
+        ? "Krispiga Hoppers – tillval till vår exklusiva Premium-buffé"
+        : "Crispy Hoppers – add-on to our exclusive Premium buffet";
     }
 
     function getBuffetImgCaption(idx) {

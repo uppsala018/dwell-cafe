@@ -23,11 +23,12 @@
         "price": "150 – 175 kr",
         "badge": { "sv": "Premium-hörna · Forntida kokkonst", "en": "Premium Corner · Ancient Cooking" },
         "addon": {
-          "name": { "sv": "Krispiga Hoppers (Tillval)", "en": "Crispy Hoppers (Add-on)" },
+          "name": { "sv": "Krispiga Hoppers direkt från pannan (Tillval)", "en": "Crispy Hoppers Fresh Off the Pan (Add-on)" },
           "desc": {
             "sv": "Nygräddade, papperskrispiga hoppers på fermenterat rismjöl & kokosmjölk med lunu miris.",
-            "en": "Freshly made paper-crisp fermented rice & coconut milk hoppers served with fiery lunu miris."
-          }
+            "en": "Freshly griddled paper-crisp fermented rice & coconut milk hoppers served with fiery lunu miris."
+          },
+          "image": "images/hopper-pan.jpg"
         },
         "dishes": [
           {
@@ -47,6 +48,10 @@
         ]
       },
       "standardBuffet": {
+        "images": [
+          { "src": "images/buffet-rolls.jpg", "caption": { "sv": "Krispiga srilankesiska rolls & varm buffé", "en": "Crispy Sri Lankan rolls & hot buffet line" } },
+          { "src": "images/buffet-trays.jpg", "caption": { "sv": "Varm buffé med grytor, kryddat ris & tillbehör", "en": "Hot buffet trays with curries, spiced rice & sides" } }
+        ],
         "subtitle": {
           "sv": "Exotisk srilankesisk vardagsbuffé – lagad från grunden",
           "en": "Exotic Sri Lankan weekday buffet – cooked from scratch"
@@ -55,7 +60,7 @@
           { "name": { "sv": "Aromatisk srilankesisk kycklingcurry", "en": "Aromatic Sri Lankan Chicken Curry" }, "tag": { "sv": "Kött", "en": "Meat" } },
           { "name": { "sv": "Parippu – Krämig röd linscurry med curryblad", "en": "Parippu – Creamy Red Lentil Dhal Curry" }, "tag": { "sv": "Vegansk", "en": "Vegan" } },
           { "name": { "sv": "Bonchi – Kryddade gröna bönor med rödlök", "en": "Bonchi – Tempered Green Beans with Red Onion" }, "tag": { "sv": "Vegansk", "en": "Vegan" } },
-          { "name": { "sv": "Saffrans- & kardemummaris samt ångkokt basmati", "en": "Saffron & Cardamom Rice & Steamed Basmati" }, "tag": { "sv": "Tillbehör", "en": "Side" } },
+          { "name": { "sv": "Saffrans- & kardemummaris samt krispiga rolls", "en": "Saffron & Cardamom Rice & Crispy Rolls" }, "tag": { "sv": "Tillbehör", "en": "Side" } },
           { "name": { "sv": "Pol Sambol, krispiga papadum & fräsch salladsbuffé", "en": "Pol Sambol, Crispy Papadum & Fresh Salad Bar" }, "tag": { "sv": "Ingår", "en": "Included" } }
         ]
       }
@@ -64,18 +69,19 @@
       "label": { "sv": "Tisdag", "en": "Tuesday" },
       "short": { "sv": "Tis", "en": "Tue" },
       "theme": {
-        "sv": "Sydkustens smaker & string hoppers",
-        "en": "Southern Coast Flavours & String Hoppers"
+        "sv": "Sydkustens smaker & nygräddat Pol Roti",
+        "en": "Southern Coast Flavours & Fresh Pol Roti"
       },
       "premiumCorner": {
         "price": "150 – 175 kr",
         "badge": { "sv": "Premium-hörna · Forntida kokkonst", "en": "Premium Corner · Ancient Cooking" },
         "addon": {
-          "name": { "sv": "Krispiga Hoppers & Ägghopper (Tillval)", "en": "Crispy Hoppers & Egg Hopper (Add-on)" },
+          "name": { "sv": "Krispiga Ägghoppers-fat (Tillval)", "en": "Crispy Egg Hoppers Platter (Add-on)" },
           "desc": {
-            "sv": "Skålformade krispiga hoppers direkt från pannan med klassisk lunu miris & kokossambol.",
-            "en": "Bowl-shaped lacy crispy hoppers fresh off the pan with classic lunu miris & coconut sambol."
-          }
+            "sv": "Skålformade krispiga ägghoppers direkt från pannan med kryddig curry, grön chili & rödlök.",
+            "en": "Bowl-shaped lacy crispy egg hoppers served fresh with rich spiced curry, green chilli & red onion."
+          },
+          "image": "images/hopper-platter.jpg"
         },
         "dishes": [
           {
@@ -95,6 +101,10 @@
         ]
       },
       "standardBuffet": {
+        "images": [
+          { "src": "images/buffet-veg-line.jpg", "caption": { "sv": "Färgsprakande grönsaker & buffétråg", "en": "Vibrant vegetables & warm buffet trays" } },
+          { "src": "images/pol-roti.jpg", "caption": { "sv": "Gyllene srilankesiskt Pol Roti med lök & örter", "en": "Golden Sri Lankan Pol Roti with onion & herbs" } }
+        ],
         "subtitle": {
           "sv": "Exotisk srilankesisk vardagsbuffé – lagad från grunden",
           "en": "Exotic Sri Lankan weekday buffet – cooked from scratch"
@@ -103,7 +113,7 @@
           { "name": { "sv": "Devilled Chicken – Sötstark srilankesisk kyckling", "en": "Devilled Chicken – Sweet & Spicy Stir-Fry" }, "tag": { "sv": "Kött", "en": "Meat" } },
           { "name": { "sv": "Sydkustens fiskcurry i len kokosmjölk", "en": "Southern Coast Fish Curry in Coconut Milk" }, "tag": { "sv": "Fisk", "en": "Fish" } },
           { "name": { "sv": "Sötpotatis- & spenatcurry med gurkmeja", "en": "Sweet Potato & Spinach Turmeric Curry" }, "tag": { "sv": "Vegansk", "en": "Vegan" } },
-          { "name": { "sv": "Idiyappam – Ångkokta String Hoppers & ris", "en": "Idiyappam – Steamed String Hoppers & Rice" }, "tag": { "sv": "Specialitet", "en": "Specialty" } },
+          { "name": { "sv": "Nygräddat Pol Roti, String Hoppers & ris", "en": "Freshly Griddled Pol Roti, String Hoppers & Rice" }, "tag": { "sv": "Specialitet", "en": "Specialty" } },
           { "name": { "sv": "Seeni Sambol, myntaraita, papadum & salladsbuffé", "en": "Seeni Sambol, Mint Raita, Papadum & Salad Bar" }, "tag": { "sv": "Ingår", "en": "Included" } }
         ]
       }
@@ -119,11 +129,12 @@
         "price": "150 – 175 kr",
         "badge": { "sv": "Premium-hörna · Forntida kokkonst", "en": "Premium Corner · Ancient Cooking" },
         "addon": {
-          "name": { "sv": "Krispiga Hoppers med Seeni Sambol (Tillval)", "en": "Crispy Hoppers with Seeni Sambol (Add-on)" },
+          "name": { "sv": "Krispiga Hoppers med Curries & Sambol (Tillval)", "en": "Crispy Hoppers with Curries & Sambol (Add-on)" },
           "desc": {
-            "sv": "Gyllene, frasiga hoppers serverade med karamelliserad kryddlök och het chilisambol.",
-            "en": "Golden lacy hoppers paired with spiced caramelised onion sambol and chilli relish."
-          }
+            "sv": "Gyllene, frasiga hoppers serverade med parippu, seeni sambol, pol sambol och kryddig curry.",
+            "en": "Golden lacy hoppers paired with lentil dhal, seeni sambol, pol sambol, and spiced curry."
+          },
+          "image": "images/hopper-thali.jpg"
         },
         "dishes": [
           {
@@ -143,6 +154,10 @@
         ]
       },
       "standardBuffet": {
+        "images": [
+          { "src": "images/buffet-rolls.jpg", "caption": { "sv": "Srilankesiskt buffébord med krispiga rolls", "en": "Sri Lankan buffet table with crispy rolls" } },
+          { "src": "images/fb-catering-spread.jpg", "caption": { "sv": "Fräscha sallader & hemlagade röror", "en": "Fresh salads & homemade dips" } }
+        ],
         "subtitle": {
           "sv": "Exotisk srilankesisk vardagsbuffé – lagad från grunden",
           "en": "Exotic Sri Lankan weekday buffet – cooked from scratch"
@@ -169,9 +184,10 @@
         "addon": {
           "name": { "sv": "Krispiga Hoppers & Ägghoppers (Tillval)", "en": "Crispy Hoppers & Egg Hoppers (Add-on)" },
           "desc": {
-            "sv": "Spröda, skålformade srilankesiska hoppers serverade rykande färska till vår Premium-buffé.",
-            "en": "Delicate, crisp bowl-shaped Sri Lankan hoppers served piping fresh alongside our Premium buffet."
-          }
+            "sv": "Spröda, skålformade srilankesiska hoppers serverade rykande färska med dhal, sambol & curry.",
+            "en": "Delicate, crisp bowl-shaped Sri Lankan hoppers served piping fresh with dhal, sambol & curry."
+          },
+          "image": "images/hopper-thali.jpg"
         },
         "dishes": [
           {
@@ -191,6 +207,10 @@
         ]
       },
       "standardBuffet": {
+        "images": [
+          { "src": "images/buffet-rolls.jpg", "caption": { "sv": "Srilankesiskt buffébord med krispiga rolls & grytor", "en": "Sri Lankan buffet table with crispy rolls & curries" } },
+          { "src": "images/buffet-trays.jpg", "caption": { "sv": "Dagens varma bufférätter", "en": "Today's hot buffet trays" } }
+        ],
         "subtitle": {
           "sv": "Exotisk srilankesisk vardagsbuffé – lagad från grunden",
           "en": "Exotic Sri Lankan weekday buffet – cooked from scratch"
@@ -208,25 +228,26 @@
       "label": { "sv": "Fredag", "en": "Friday" },
       "short": { "sv": "Fre", "en": "Fri" },
       "theme": {
-        "sv": "Fredagsfest – Biryani & kungliga smaker",
-        "en": "Friday Feast – Biryani & Royal Flavours"
+        "sv": "Fredagsfest – Ghee-ris, Biryani & kungliga smaker",
+        "en": "Friday Feast – Ghee Rice, Biryani & Royal Flavours"
       },
       "premiumCorner": {
         "price": "150 – 175 kr",
         "badge": { "sv": "Premium-hörna · Forntida kokkonst", "en": "Premium Corner · Ancient Cooking" },
         "addon": {
-          "name": { "sv": "Krispiga Hoppers & Fest-sambol (Tillval)", "en": "Crispy Hoppers & Festive Sambol (Add-on)" },
+          "name": { "sv": "Krispiga Ägghoppers & Fest-curry (Tillval)", "en": "Crispy Egg Hoppers & Festive Curry (Add-on)" },
           "desc": {
-            "sv": "Nygjorda krispiga hoppers som kronan på verket för fredagens exklusiva buffé.",
-            "en": "Freshly griddled crispy hoppers as the crowning touch to Friday's exclusive buffet."
-          }
+            "sv": "Nygjorda krispiga hoppers med kryddig curry som kronan på verket för fredagens exklusiva buffé.",
+            "en": "Freshly griddled crispy hoppers with festive curry as the crowning touch to Friday's exclusive buffet."
+          },
+          "image": "images/hopper-platter.jpg"
         },
         "dishes": [
           {
             "name": { "sv": "Kungligt ghee-ris & långkokt lamm i lerkruka", "en": "Royal Ghee Rice & Clay-Pot Slow-Braised Lamb" },
             "desc": {
-              "sv": "Kryddat basmatiris med gyllene cashewnötter, russin, nejlika och långkokt högtidscurry.",
-              "en": "Fragrant basmati with golden cashews, raisins, cloves, and celebratory slow-braised curry."
+              "sv": "Kryddat basmatiris med gyllene cashewnötter, russin, rostad lök, curryblad och långkokt högtidscurry.",
+              "en": "Fragrant basmati with golden cashews, raisins, fried shallots, curry leaves, and slow-braised festive curry."
             }
           },
           {
@@ -239,6 +260,10 @@
         ]
       },
       "standardBuffet": {
+        "images": [
+          { "src": "images/premium-ghee-rice.jpg", "caption": { "sv": "Gyllene kryddat ghee-ris med rostad lök, cashewnötter & curryblad", "en": "Golden spiced ghee rice with fried shallots, cashews & curry leaves" } },
+          { "src": "images/buffet-veg-line.jpg", "caption": { "sv": "Fredagens färska grönsaker & bufférätter", "en": "Friday's fresh vegetables & buffet trays" } }
+        ],
         "subtitle": {
           "sv": "Exotisk srilankesisk vardagsbuffé – lagad från grunden",
           "en": "Exotic Sri Lankan weekday buffet – cooked from scratch"
@@ -266,6 +291,18 @@
             "image": "images/fb-vada-fritters.jpg"
           },
           {
+            "name": { "sv": "Färskstekt Srilankesisk Pol Roti", "en": "Freshly Griddled Sri Lankan Pol Roti" },
+            "desc": { "sv": "Gyllene kokos-flatbread med finhackad rödlök, grön chili och curryblad – serveras med het lunu miris.", "en": "Golden coconut flatbread with red onion, green chilli, and curry leaves – served with fiery lunu miris." },
+            "tag": { "sv": "Vegansk", "en": "Vegan" },
+            "image": "images/pol-roti.jpg"
+          },
+          {
+            "name": { "sv": "Krispiga Srilankesiska Rolls", "en": "Crispy Sri Lankan Rolls" },
+            "desc": { "sv": "Frasiga fyllda srilankesiska rullar med kryddad fyllning och hemlagad chilisås.", "en": "Crisp golden Sri Lankan savoury rolls served with homemade chilli dipping sauce." },
+            "tag": { "sv": "Street Food", "en": "Street Food" },
+            "image": "images/buffet-rolls.jpg"
+          },
+          {
             "name": { "sv": "Rökt Aubergineröra & Granatäpple", "en": "Smoky Aubergine Dip & Pomegranate" },
             "desc": { "sv": "Krämig hemlagad aubergine med kallpressad olivolja, granatäpple och färska örter.", "en": "Creamy homemade aubergine drizzled with olive oil, ruby pomegranate seeds, and fresh herbs." },
             "tag": { "sv": "Vegetarisk", "en": "Vegetarian" },
@@ -277,28 +314,34 @@
         "title": { "sv": "Lördagens Signaturrätter", "en": "Saturday Signature Mains" },
         "items": [
           {
-            "name": { "sv": "Jaffna Kryddig Kungsräkcurry", "en": "Jaffna Spiced King Prawn Curry" },
-            "desc": { "sv": "Nord-srilankesisk skaldjurscurry med rostade kryddor, tamarind, curryblad och doftande kokosris.", "en": "Northern Sri Lankan seafood curry with roasted spices, tamarind, curry leaves, and fragrant coconut rice." },
-            "tag": { "sv": "Signatur", "en": "Signature" },
-            "image": "images/mockup-alacarte-lamprais.jpg"
+            "name": { "sv": "Krispiga Hoppers-tallrik (Premium)", "en": "Crispy Hoppers Platter (Premium)" },
+            "desc": { "sv": "Rykande färska, papperskrispiga hoppers & ägghopper serverade med kycklingcurry, parippu, seeni sambol & pol sambol.", "en": "Piping-fresh lacy crispy hoppers & egg hopper served with spiced curry, lentil dhal, seeni sambol & pol sambol." },
+            "tag": { "sv": "Premium", "en": "Premium" },
+            "image": "images/hopper-thali.jpg"
           },
           {
-            "name": { "sv": "Äkta Srilankesisk Kottu Roti", "en": "Authentic Sri Lankan Kottu Roti" },
-            "desc": { "sv": "Hackat gyllene flatbread stekt på het häll med grönsaker, ägg och aromatisk currysås (kyckling, biff eller vegansk).", "en": "Chopped golden flatbread griddled with vegetables, spices, and rich curry gravy (chicken, beef, or vegan)." },
+            "name": { "sv": "Sällskapsfat med 6 Ägghoppers & Curry", "en": "Sharing Platter: 6 Egg Hoppers & Curry" },
+            "desc": { "sv": "Sex nygjorda krispiga ägghoppers kring mustig långkokscurry, färsk rödlök och grön chili – perfekt att dela.", "en": "Six freshly griddled crispy egg hoppers surrounding rich slow-cooked curry, red onion, and green chilli – made for sharing." },
+            "tag": { "sv": "Att dela", "en": "Sharing" },
+            "image": "images/hopper-platter.jpg"
+          },
+          {
+            "name": { "sv": "Kungligt Ghee-ris & Långkokt Curry", "en": "Royal Ghee Rice & Heritage Curry" },
+            "desc": { "sv": "Doftande gyllene ghee-ris toppat med karamelliserad lök, cashewnötter, russin och curryblad samt valfri curry.", "en": "Fragrant golden ghee rice topped with fried shallots, cashews, raisins, and curry leaves with your choice of curry." },
+            "tag": { "sv": "Forntida recept", "en": "Heritage Recipe" },
+            "image": "images/premium-ghee-rice.jpg"
+          },
+          {
+            "name": { "sv": "Glaserad Kryddig Biff & Kottu Roti", "en": "Spiced Glazed Beef & Kottu Roti" },
+            "desc": { "sv": "Mör glaserad biff med salladslök eller klassisk hackad Kottu Roti stekt på het häll med aromatiska kryddor.", "en": "Tender spiced glazed beef with spring onions, or classic griddled Kottu Roti tossed with aromatic Sri Lankan spices." },
             "tag": { "sv": "Klassiker", "en": "Classic" },
             "image": "images/fb-glazed-beef.jpg"
           },
           {
-            "name": { "sv": "Krispiga Hoppers-tallrik (Premium)", "en": "Crispy Hoppers Platter (Premium)" },
-            "desc": { "sv": "Två papperskrispiga hoppers och en ägghopper serverade med dagens långkokscurry, lunu miris och seeni sambol.", "en": "Two paper-crisp hoppers and one egg hopper served with slow-cooked heritage curry, lunu miris, and seeni sambol." },
-            "tag": { "sv": "Premium", "en": "Premium" },
-            "image": "images/mockup-crispy-hoppers.jpg"
-          },
-          {
             "name": { "sv": "Traditionell Lamprais i Bananblad", "en": "Traditional Banana-Leaf Lamprais" },
-            "desc": { "sv": "Bakat i bananblad med kryddat ris, långkokt curry, aubergine moju, seeni sambol och krispig blachan.", "en": "Slow-baked in banana leaf with spiced stock rice, heritage curry, eggplant moju, seeni sambol, and crispy accents." },
-            "tag": { "sv": "Forntida recept", "en": "Heritage Recipe" },
-            "image": "images/mockup-premium-buffet.jpg"
+            "desc": { "sv": "Bakat i bananblad med kryddat ris, långkokt curry, aubergine moju, seeni sambol och krispiga tillbehör.", "en": "Slow-baked in banana leaf with spiced stock rice, heritage curry, eggplant moju, seeni sambol, and crispy accents." },
+            "tag": { "sv": "Signatur", "en": "Signature" },
+            "image": "images/mockup-alacarte-lamprais.jpg"
           }
         ]
       },
