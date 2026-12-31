@@ -1,0 +1,318 @@
+{
+  "openingHours": {
+    "sv": [
+      { "days": "Måndag – Fredag", "hours": "10.00 – 18.00", "note": "Srilankesisk buffé (ny meny varje dag)" },
+      { "days": "Lördag", "hours": "10.00 – 22.00", "note": "À la carte hela dagen" },
+      { "days": "Söndag", "hours": "Stängt", "note": "Välkommen åter måndag kl. 10.00" }
+    ],
+    "en": [
+      { "days": "Monday – Friday", "hours": "10:00 – 18:00", "note": "Sri Lankan buffet (new menu every day)" },
+      { "days": "Saturday", "hours": "10:00 – 22:00", "note": "À la carte menu all day" },
+      { "days": "Sunday", "hours": "Closed", "note": "Welcome back Monday at 10:00" }
+    ]
+  },
+  "weekdays": {
+    "monday": {
+      "label": { "sv": "Måndag", "en": "Monday" },
+      "short": { "sv": "Mån", "en": "Mon" },
+      "theme": {
+        "sv": "Kandys kryddor & långkok",
+        "en": "Spices & Slow-Cooking of Kandy"
+      },
+      "premiumCorner": {
+        "price": "150 – 175 kr",
+        "badge": { "sv": "Premium-hörna · Forntida kokkonst", "en": "Premium Corner · Ancient Cooking" },
+        "addon": {
+          "name": { "sv": "Krispiga Hoppers (Tillval)", "en": "Crispy Hoppers (Add-on)" },
+          "desc": {
+            "sv": "Nygräddade, papperskrispiga hoppers på fermenterat rismjöl & kokosmjölk med lunu miris.",
+            "en": "Freshly made paper-crisp fermented rice & coconut milk hoppers served with fiery lunu miris."
+          }
+        },
+        "dishes": [
+          {
+            "name": { "sv": "Kalu Pol – Forntida svart biffcurry", "en": "Kalu Pol – Ancient Black Roasted Beef Curry" },
+            "desc": {
+              "sv": "Långkokt i lergryta med mörkrostat ris, kokos, svartpeppar och ceylonkanel.",
+              "en": "Slow-simmered in clay pots with dark-roasted rice, coconut, black pepper, and Ceylon cinnamon."
+            }
+          },
+          {
+            "name": { "sv": "Kaju Maluwa – Kunglig cashewcurry", "en": "Kaju Maluwa – Royal Cashew Curry" },
+            "desc": {
+              "sv": "Len kokosmjölkscurry med hela cashewnötter, gröna ärtor och färska curryblad.",
+              "en": "Velvety coconut milk curry with whole cashews, green peas, and fragrant curry leaves."
+            }
+          }
+        ]
+      },
+      "standardBuffet": {
+        "subtitle": {
+          "sv": "Exotisk srilankesisk vardagsbuffé – lagad från grunden",
+          "en": "Exotic Sri Lankan weekday buffet – cooked from scratch"
+        },
+        "dishes": [
+          { "name": { "sv": "Aromatisk srilankesisk kycklingcurry", "en": "Aromatic Sri Lankan Chicken Curry" }, "tag": { "sv": "Kött", "en": "Meat" } },
+          { "name": { "sv": "Parippu – Krämig röd linscurry med curryblad", "en": "Parippu – Creamy Red Lentil Dhal Curry" }, "tag": { "sv": "Vegansk", "en": "Vegan" } },
+          { "name": { "sv": "Bonchi – Kryddade gröna bönor med rödlök", "en": "Bonchi – Tempered Green Beans with Red Onion" }, "tag": { "sv": "Vegansk", "en": "Vegan" } },
+          { "name": { "sv": "Saffrans- & kardemummaris samt ångkokt basmati", "en": "Saffron & Cardamom Rice & Steamed Basmati" }, "tag": { "sv": "Tillbehör", "en": "Side" } },
+          { "name": { "sv": "Pol Sambol, krispiga papadum & fräsch salladsbuffé", "en": "Pol Sambol, Crispy Papadum & Fresh Salad Bar" }, "tag": { "sv": "Ingår", "en": "Included" } }
+        ]
+      }
+    },
+    "tuesday": {
+      "label": { "sv": "Tisdag", "en": "Tuesday" },
+      "short": { "sv": "Tis", "en": "Tue" },
+      "theme": {
+        "sv": "Sydkustens smaker & string hoppers",
+        "en": "Southern Coast Flavours & String Hoppers"
+      },
+      "premiumCorner": {
+        "price": "150 – 175 kr",
+        "badge": { "sv": "Premium-hörna · Forntida kokkonst", "en": "Premium Corner · Ancient Cooking" },
+        "addon": {
+          "name": { "sv": "Krispiga Hoppers & Ägghopper (Tillval)", "en": "Crispy Hoppers & Egg Hopper (Add-on)" },
+          "desc": {
+            "sv": "Skålformade krispiga hoppers direkt från pannan med klassisk lunu miris & kokossambol.",
+            "en": "Bowl-shaped lacy crispy hoppers fresh off the pan with classic lunu miris & coconut sambol."
+          }
+        },
+        "dishes": [
+          {
+            "name": { "sv": "Forntida lammcurry i lergryta", "en": "Ancient Clay-Pot Spiced Lamb Curry" },
+            "desc": {
+              "sv": "Mört lamm bräserat med rostade korianderfrön, bockhornsklöver, pandanblad och tamarind.",
+              "en": "Tender lamb braised with toasted coriander seeds, fenugreek, pandan leaf, and tamarind."
+            }
+          },
+          {
+            "name": { "sv": "Wambatu Moju – Karameliserad aubergine", "en": "Wambatu Moju – Caramelised Eggplant Pickle" },
+            "desc": {
+              "sv": "Traditionell sötsyrlig festsambol på friterad aubergine, schalottenlök och grön chili.",
+              "en": "Traditional sweet-and-tangy festive relish of aubergine, shallots, and green chilli."
+            }
+          }
+        ]
+      },
+      "standardBuffet": {
+        "subtitle": {
+          "sv": "Exotisk srilankesisk vardagsbuffé – lagad från grunden",
+          "en": "Exotic Sri Lankan weekday buffet – cooked from scratch"
+        },
+        "dishes": [
+          { "name": { "sv": "Devilled Chicken – Sötstark srilankesisk kyckling", "en": "Devilled Chicken – Sweet & Spicy Stir-Fry" }, "tag": { "sv": "Kött", "en": "Meat" } },
+          { "name": { "sv": "Sydkustens fiskcurry i len kokosmjölk", "en": "Southern Coast Fish Curry in Coconut Milk" }, "tag": { "sv": "Fisk", "en": "Fish" } },
+          { "name": { "sv": "Sötpotatis- & spenatcurry med gurkmeja", "en": "Sweet Potato & Spinach Turmeric Curry" }, "tag": { "sv": "Vegansk", "en": "Vegan" } },
+          { "name": { "sv": "Idiyappam – Ångkokta String Hoppers & ris", "en": "Idiyappam – Steamed String Hoppers & Rice" }, "tag": { "sv": "Specialitet", "en": "Specialty" } },
+          { "name": { "sv": "Seeni Sambol, myntaraita, papadum & salladsbuffé", "en": "Seeni Sambol, Mint Raita, Papadum & Salad Bar" }, "tag": { "sv": "Ingår", "en": "Included" } }
+        ]
+      }
+    },
+    "wednesday": {
+      "label": { "sv": "Onsdag", "en": "Wednesday" },
+      "short": { "sv": "Ons", "en": "Wed" },
+      "theme": {
+        "sv": "Höglandets örter & kryddiga grytor",
+        "en": "Highland Herbs & Spiced Curries"
+      },
+      "premiumCorner": {
+        "price": "150 – 175 kr",
+        "badge": { "sv": "Premium-hörna · Forntida kokkonst", "en": "Premium Corner · Ancient Cooking" },
+        "addon": {
+          "name": { "sv": "Krispiga Hoppers med Seeni Sambol (Tillval)", "en": "Crispy Hoppers with Seeni Sambol (Add-on)" },
+          "desc": {
+            "sv": "Gyllene, frasiga hoppers serverade med karamelliserad kryddlök och het chilisambol.",
+            "en": "Golden lacy hoppers paired with spiced caramelised onion sambol and chilli relish."
+          }
+        },
+        "dishes": [
+          {
+            "name": { "sv": "Ambul Thiyal – Forntida syrlig svartpepparfisk", "en": "Ambul Thiyal – Ancient Sour Black-Pepper Fish" },
+            "desc": {
+              "sv": "Ikonisk srilankesisk fiskrätt långkokt med goraka, krossad svartpeppar och curryblad.",
+              "en": "Iconic Sri Lankan fish slow-cooked with goraka tamarind, cracked black pepper, and curry leaves."
+            }
+          },
+          {
+            "name": { "sv": "Kalu Wattakka – Rostad pumpa- & kokoscurry", "en": "Kalu Wattakka – Roasted Pumpkin & Coconut Curry" },
+            "desc": {
+              "sv": "Sammetsslen pumpagryta smaksatt med rostad spiskummin, senapsfrön och färsk kokos.",
+              "en": "Silky pumpkin curry infused with toasted cumin, mustard seeds, and fresh coconut."
+            }
+          }
+        ]
+      },
+      "standardBuffet": {
+        "subtitle": {
+          "sv": "Exotisk srilankesisk vardagsbuffé – lagad från grunden",
+          "en": "Exotic Sri Lankan weekday buffet – cooked from scratch"
+        },
+        "dishes": [
+          { "name": { "sv": "Kryddig nötgryta med ceylonkanel & kardemumma", "en": "Spiced Beef Stew with Ceylon Cinnamon & Cardamom" }, "tag": { "sv": "Kött", "en": "Meat" } },
+          { "name": { "sv": "Kikärts- & kokoscurry med rostade kryddor", "en": "Chickpea & Coconut Curry with Roasted Spices" }, "tag": { "sv": "Vegansk", "en": "Vegan" } },
+          { "name": { "sv": "Gova Mallum – Wokad vitkål med färsk kokos & lime", "en": "Gova Mallum – Tempered Cabbage with Coconut & Lime" }, "tag": { "sv": "Vegansk", "en": "Vegan" } },
+          { "name": { "sv": "Doftande Kaha Bath (gurkmejaris) & basmati", "en": "Fragrant Kaha Bath (Yellow Rice) & Basmati" }, "tag": { "sv": "Tillbehör", "en": "Side" } },
+          { "name": { "sv": "Krispiga Ulundu Vade, kokoschutney & salladsbuffé", "en": "Crispy Ulundu Vade, Coconut Chutney & Salad Bar" }, "tag": { "sv": "Ingår", "en": "Included" } }
+        ]
+      }
+    },
+    "thursday": {
+      "label": { "sv": "Torsdag", "en": "Thursday" },
+      "short": { "sv": "Tor", "en": "Thu" },
+      "theme": {
+        "sv": "Forntida jackfruit & kryddstarka klassiker",
+        "en": "Ancient Jackfruit & Spiced Classics"
+      },
+      "premiumCorner": {
+        "price": "150 – 175 kr",
+        "badge": { "sv": "Premium-hörna · Forntida kokkonst", "en": "Premium Corner · Ancient Cooking" },
+        "addon": {
+          "name": { "sv": "Krispiga Hoppers & Ägghoppers (Tillval)", "en": "Crispy Hoppers & Egg Hoppers (Add-on)" },
+          "desc": {
+            "sv": "Spröda, skålformade srilankesiska hoppers serverade rykande färska till vår Premium-buffé.",
+            "en": "Delicate, crisp bowl-shaped Sri Lankan hoppers served piping fresh alongside our Premium buffet."
+          }
+        },
+        "dishes": [
+          {
+            "name": { "sv": "Polos Ambula – Långkokt ung jackfruit (forntida recept)", "en": "Polos Ambula – Slow-Cooked Young Jackfruit (Ancient Recipe)" },
+            "desc": {
+              "sv": "Kokad i timmar i lergryta med mörkrostade kryddor, goraka och färska örter – 100 % växtbaserad.",
+              "en": "Simmered for hours in clay pots with dark-roasted spices, goraka, and herbs – 100% plant-based."
+            }
+          },
+          {
+            "name": { "sv": "Kandyan svart kycklingcurry med rostade kryddor", "en": "Kandyan Black Roasted Chicken Curry" },
+            "desc": {
+              "sv": "Djup, mustig smak från handrostad curryblandning, svartpeppar, citrongräs och kokosgrädde.",
+              "en": "Deep, rich flavour from hand-roasted curry powder, black pepper, lemongrass, and coconut cream."
+            }
+          }
+        ]
+      },
+      "standardBuffet": {
+        "subtitle": {
+          "sv": "Exotisk srilankesisk vardagsbuffé – lagad från grunden",
+          "en": "Exotic Sri Lankan weekday buffet – cooked from scratch"
+        },
+        "dishes": [
+          { "name": { "sv": "Glaserad kryddig biff med salladslök", "en": "Spiced Glazed Beef with Spring Onions" }, "tag": { "sv": "Kött", "en": "Meat" } },
+          { "name": { "sv": "Aromatisk fisk- & limecurry med curryblad", "en": "Aromatic Fish & Lime Curry with Curry Leaves" }, "tag": { "sv": "Fisk", "en": "Fish" } },
+          { "name": { "sv": "Rathu Ala – Srilankesisk rödbetscurry i kokosmjölk", "en": "Rathu Ala – Sri Lankan Beetroot Coconut Curry" }, "tag": { "sv": "Vegansk", "en": "Vegan" } },
+          { "name": { "sv": "Krämig Parippu (röd linscurry) & ångkokt ris", "en": "Creamy Parippu (Red Lentil Dhal) & Steamed Rice" }, "tag": { "sv": "Vegansk", "en": "Vegan" } },
+          { "name": { "sv": "Krispiga vade, rödbetshummus, sambol & salladsbuffé", "en": "Crispy Vada, Beetroot Hummus, Sambol & Salad Bar" }, "tag": { "sv": "Ingår", "en": "Included" } }
+        ]
+      }
+    },
+    "friday": {
+      "label": { "sv": "Fredag", "en": "Friday" },
+      "short": { "sv": "Fre", "en": "Fri" },
+      "theme": {
+        "sv": "Fredagsfest – Biryani & kungliga smaker",
+        "en": "Friday Feast – Biryani & Royal Flavours"
+      },
+      "premiumCorner": {
+        "price": "150 – 175 kr",
+        "badge": { "sv": "Premium-hörna · Forntida kokkonst", "en": "Premium Corner · Ancient Cooking" },
+        "addon": {
+          "name": { "sv": "Krispiga Hoppers & Fest-sambol (Tillval)", "en": "Crispy Hoppers & Festive Sambol (Add-on)" },
+          "desc": {
+            "sv": "Nygjorda krispiga hoppers som kronan på verket för fredagens exklusiva buffé.",
+            "en": "Freshly griddled crispy hoppers as the crowning touch to Friday's exclusive buffet."
+          }
+        },
+        "dishes": [
+          {
+            "name": { "sv": "Kungligt ghee-ris & långkokt lamm i lerkruka", "en": "Royal Ghee Rice & Clay-Pot Slow-Braised Lamb" },
+            "desc": {
+              "sv": "Kryddat basmatiris med gyllene cashewnötter, russin, nejlika och långkokt högtidscurry.",
+              "en": "Fragrant basmati with golden cashews, raisins, cloves, and celebratory slow-braised curry."
+            }
+          },
+          {
+            "name": { "sv": "Srilankesisk ananas- & chilicurry (Annasi)", "en": "Sri Lankan Spiced Pineapple Curry (Annasi)" },
+            "desc": {
+              "sv": "Söt, kryddig och frisk festcurry med färsk ananas, senapsfrön, kanel och kokosmjölk.",
+              "en": "Sweet, spiced, and vibrant festive curry with fresh pineapple, mustard seeds, cinnamon, and coconut milk."
+            }
+          }
+        ]
+      },
+      "standardBuffet": {
+        "subtitle": {
+          "sv": "Exotisk srilankesisk vardagsbuffé – lagad från grunden",
+          "en": "Exotic Sri Lankan weekday buffet – cooked from scratch"
+        },
+        "dishes": [
+          { "name": { "sv": "Srilankesisk Kyckling Biryani med mynta & cashewnötter", "en": "Sri Lankan Chicken Biryani with Mint & Cashews" }, "tag": { "sv": "Favorit", "en": "Favourite" } },
+          { "name": { "sv": "Ala Thel Dala – Kryddstekt potatis med chiliflakes", "en": "Ala Thel Dala – Tempered Spiced Potatoes" }, "tag": { "sv": "Vegansk", "en": "Vegan" } },
+          { "name": { "sv": "Långkokt grönsakscurry med okrabönor & kokos", "en": "Slow-Simmered Vegetable & Okra Coconut Curry" }, "tag": { "sv": "Vegansk", "en": "Vegan" } },
+          { "name": { "sv": "Krämig aubergineröra med granatäpple & örter", "en": "Smoky Aubergine Dip with Pomegranate & Herbs" }, "tag": { "sv": "Vegetarisk", "en": "Vegetarian" } },
+          { "name": { "sv": "Mangochutney, papadum, yoghurt-raita & salladsbuffé", "en": "Mango Chutney, Papadum, Yoghurt Raita & Salad Bar" }, "tag": { "sv": "Ingår", "en": "Included" } }
+        ]
+      }
+    }
+  },
+  "saturdayAlacarte": {
+    "hours": { "sv": "Lördag 10.00 – 22.00 (Hela dagen)", "en": "Saturday 10:00 – 22:00 (All Day)" },
+    "categories": [
+      {
+        "title": { "sv": "Förrätter & Smårätter", "en": "Starters & Small Plates" },
+        "items": [
+          {
+            "name": { "sv": "Krispiga Ulundu Vade", "en": "Crispy Ulundu Vada" },
+            "desc": { "sv": "Gyllene srilankesiska linsringar med curryblad, färsk kokoschutney & rödbetshummus.", "en": "Golden Sri Lankan lentil fritters with curry leaves, fresh coconut chutney & beetroot hummus." },
+            "tag": { "sv": "Vegansk", "en": "Vegan" },
+            "image": "images/fb-vada-fritters.jpg"
+          },
+          {
+            "name": { "sv": "Rökt Aubergineröra & Granatäpple", "en": "Smoky Aubergine Dip & Pomegranate" },
+            "desc": { "sv": "Krämig hemlagad aubergine med kallpressad olivolja, granatäpple och färska örter.", "en": "Creamy homemade aubergine drizzled with olive oil, ruby pomegranate seeds, and fresh herbs." },
+            "tag": { "sv": "Vegetarisk", "en": "Vegetarian" },
+            "image": "images/fb-baba-ganoush.jpg"
+          }
+        ]
+      },
+      {
+        "title": { "sv": "Lördagens Signaturrätter", "en": "Saturday Signature Mains" },
+        "items": [
+          {
+            "name": { "sv": "Jaffna Kryddig Kungsräkcurry", "en": "Jaffna Spiced King Prawn Curry" },
+            "desc": { "sv": "Nord-srilankesisk skaldjurscurry med rostade kryddor, tamarind, curryblad och doftande kokosris.", "en": "Northern Sri Lankan seafood curry with roasted spices, tamarind, curry leaves, and fragrant coconut rice." },
+            "tag": { "sv": "Signatur", "en": "Signature" },
+            "image": "images/mockup-alacarte-lamprais.jpg"
+          },
+          {
+            "name": { "sv": "Äkta Srilankesisk Kottu Roti", "en": "Authentic Sri Lankan Kottu Roti" },
+            "desc": { "sv": "Hackat gyllene flatbread stekt på het häll med grönsaker, ägg och aromatisk currysås (kyckling, biff eller vegansk).", "en": "Chopped golden flatbread griddled with vegetables, spices, and rich curry gravy (chicken, beef, or vegan)." },
+            "tag": { "sv": "Klassiker", "en": "Classic" },
+            "image": "images/fb-glazed-beef.jpg"
+          },
+          {
+            "name": { "sv": "Krispiga Hoppers-tallrik (Premium)", "en": "Crispy Hoppers Platter (Premium)" },
+            "desc": { "sv": "Två papperskrispiga hoppers och en ägghopper serverade med dagens långkokscurry, lunu miris och seeni sambol.", "en": "Two paper-crisp hoppers and one egg hopper served with slow-cooked heritage curry, lunu miris, and seeni sambol." },
+            "tag": { "sv": "Premium", "en": "Premium" },
+            "image": "images/mockup-crispy-hoppers.jpg"
+          },
+          {
+            "name": { "sv": "Traditionell Lamprais i Bananblad", "en": "Traditional Banana-Leaf Lamprais" },
+            "desc": { "sv": "Bakat i bananblad med kryddat ris, långkokt curry, aubergine moju, seeni sambol och krispig blachan.", "en": "Slow-baked in banana leaf with spiced stock rice, heritage curry, eggplant moju, seeni sambol, and crispy accents." },
+            "tag": { "sv": "Forntida recept", "en": "Heritage Recipe" },
+            "image": "images/mockup-premium-buffet.jpg"
+          }
+        ]
+      },
+      {
+        "title": { "sv": "Efterrätter & Ceylon-te", "en": "Desserts & Ceylon Tea" },
+        "items": [
+          {
+            "name": { "sv": "Krämiga Granatäppledesserter & Hembakat", "en": "Creamy Pomegranate Desserts & Homemade Cakes" },
+            "desc": { "sv": "Våra populära krämiga glasdesserter med granatäpple, watalappan samt hembakade kakor och äkta Ceylon-chai.", "en": "Our popular creamy glass desserts with pomegranate, watalappan, plus homemade cakes and real Ceylon chai." },
+            "tag": { "sv": "Café", "en": "Café" },
+            "image": "images/ig-pomegranate-dessert.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

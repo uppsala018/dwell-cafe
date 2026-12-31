@@ -1,0 +1,16 @@
+{
+  "activeDay": "thursday",
+  "buffetDay": "thursday",
+  "mode": "weekday_buffet",
+  "date": "2026-12-31",
+  "updatedAtStockholm": "2026-12-31 11:24 CET",
+  "dayLabel": {
+    "sv": "Torsdag",
+    "en": "Thursday"
+  },
+  "statusBanner": {
+    "sv": "Dagens meny (Torsdag): Forntida jackfruit & kryddstarka klassiker · Buffé 10.00–18.00",
+    "en": "Today's menu (Thursday): Ancient Jackfruit & Spiced Classics · Buffet 10:00–18:00"
+  },
+  "updatedBy": "Dwell Café Daily Menu Agent (06:00 Europe/Stockholm)"
+}
